@@ -34,7 +34,14 @@ jobs:
       - name: Open pull request
         env:
           GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ steps.branch.outputs.branch }}
         run: |
-          gh pr create --base main --head "${{ steps.branch.outputs.branch }}" \
+          if gh pr create --base main --head "$BRANCH" \
             --title "Add pricing section to homepage" \
-            --body "New pricing section with our three engagements, plus a refreshed response-time line on Contact. Copy from marketing, ready for translation."
+            --body "New pricing section with our three engagements, plus a refreshed response-time line on Contact. Copy from marketing, ready for translation."; then
+            echo "PR opened for $BRANCH" >> "$GITHUB_STEP_SUMMARY"
+          else
+            url="https://github.com/${{ github.repository }}/compare/main...$BRANCH?expand=1"
+            echo "::warning::Actions may not open pull requests in this repo. Open it here: $url (or tick Settings > Actions > General > Allow GitHub Actions to create and approve pull requests)"
+            echo "### Branch ready, open the PR by hand: [$BRANCH]($url)" >> "$GITHUB_STEP_SUMMARY"
+          fi
