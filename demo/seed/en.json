@@ -1,15 +1,15 @@
 {
   "HomePage": {
     "stats": {
-      "companiesValue": "300+"
+      "companiesValue": "{{stat}}"
     },
     "pricing": {
       "heading": "Simple, transparent engagements",
-      "subheading": "Pricelayer engagements are billed in euros, with no retainers and no software fees.",
+      "subheading": "{{brand}} engagements are billed in euros, with no retainers and no software fees.",
       "audit": {
-        "title": "Monetisation Review",
-        "price": "€7,500 fixed fee",
-        "description": "We'll knock it out of the park in two weeks, or your money back."
+        "title": "{{service}}",
+        "price": "{{price}} fixed fee",
+        "description": "{{idiom}}"
       },
       "packaging": {
         "title": "Packaging Strategy",
@@ -21,12 +21,12 @@
         "price": "From €24,000",
         "description": "Tiers, feature gating and price points backed by willingness-to-pay research."
       },
-      "cta": "Book your free 45-minute diagnostic call"
+      "cta": "Book your free {{minutes}}-minute diagnostic call"
     }
   },
   "ContactPage": {
     "sidebar": {
-      "responseTimeText": "We respond within 24 hours, usually faster."
+      "responseTimeText": "We respond within {{response}}, usually faster."
     }
   }
 }
