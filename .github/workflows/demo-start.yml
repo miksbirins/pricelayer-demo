@@ -1,0 +1,40 @@
+name: Demo start
+# Creates a throwaway branch off main with the seeded copy change and opens a
+# pull request. The globalize Workflow picks the PR up and runs on it.
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "Who the demo is for (used in the branch name)"
+        required: true
+        default: "demo"
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  start:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Create demo branch with seeded copy
+        id: branch
+        run: |
+          slug=$(echo "${{ inputs.name }}" | tr '[:upper:]' '[:lower:]' | tr -cs 'a-z0-9' '-' | sed 's/^-//;s/-$//')
+          branch="demo/$(date -u +%Y%m%d-%H%M)-${slug}"
+          git config user.name "Elena Voss"
+          git config user.email "elena.voss@pricelayer.example"
+          git checkout -b "$branch"
+          node demo/apply-seed.mjs
+          git add -A messages src
+          git commit -m "Add pricing section to homepage and refresh contact copy"
+          git push origin "$branch"
+          echo "branch=$branch" >> "$GITHUB_OUTPUT"
+      - name: Open pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh pr create --base main --head "${{ steps.branch.outputs.branch }}" \
+            --title "Add pricing section to homepage" \
+            --body "New pricing section with our three engagements, plus a refreshed response-time line on Contact. Copy from marketing, ready for translation."

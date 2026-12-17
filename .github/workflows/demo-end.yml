@@ -1,0 +1,24 @@
+name: Demo end
+# Closes every open demo pull request and deletes every demo/* branch, plus any
+# branch globalize opened for them. main is never touched.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  end:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Close demo PRs and delete demo branches
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for pr in $(gh pr list --state open --limit 100 --json number,headRefName --jq '.[] | select(.headRefName | startswith("demo/")) | .number'); do
+            gh pr close "$pr" --comment "Demo finished, closing." && echo "closed #$pr"
+          done
+          git fetch origin '+refs/heads/demo/*:refs/remotes/origin/demo/*' || true
+          for b in $(git branch -r --format='%(refname:short)' | grep '^origin/demo/' | sed 's#^origin/##'); do
+            git push origin --delete "$b" && echo "deleted $b"
+          done

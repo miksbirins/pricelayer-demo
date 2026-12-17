@@ -1,0 +1,32 @@
+{
+  "HomePage": {
+    "stats": {
+      "companiesValue": "300+"
+    },
+    "pricing": {
+      "heading": "Simple, transparent engagements",
+      "subheading": "Pricelayer engagements are billed in euros, with no retainers and no software fees.",
+      "audit": {
+        "title": "Monetisation Review",
+        "price": "€7,500 fixed fee",
+        "description": "We'll knock it out of the park in two weeks, or your money back."
+      },
+      "packaging": {
+        "title": "Packaging Strategy",
+        "price": "From €18,000",
+        "description": "Bundle features into plans your buyers understand at a glance."
+      },
+      "architecture": {
+        "title": "Pricing Architecture",
+        "price": "From €24,000",
+        "description": "Tiers, feature gating and price points backed by willingness-to-pay research."
+      },
+      "cta": "Book your free 45-minute diagnostic call"
+    }
+  },
+  "ContactPage": {
+    "sidebar": {
+      "responseTimeText": "We respond within 24 hours, usually faster."
+    }
+  }
+}
