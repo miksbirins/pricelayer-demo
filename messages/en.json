@@ -85,7 +85,7 @@
     },
     "positioning": {
       "heading": "You don't need another billing tool. You need a pricing strategy.",
-      "description": "Paddle, Stripe, and Chargebee handle billing infrastructure. But the right infrastructure with the wrong pricing still leaves revenue on the table. PriceLayer is the strategy layer that sits above your billing stack — ensuring every tier, feature gate, and price point is optimized for growth."
+      "description": "Paddle, Stripe, and Chargebee handle billing infrastructure. But the right infrastructure with the wrong pricing still leaves revenue on the table. PriceLayer is the strategy layer that sits above your billing stack — ensuring every tier, feature gating and price point is optimized for growth."
     },
     "testimonials": {
       "heading": "Trusted by SaaS leaders",
@@ -201,10 +201,10 @@
   },
   "SignupPage": {
     "title": "Get started with a free pricing diagnostic.",
-    "subtitle": "Tell us about your company and we'll schedule a complimentary 30-minute pricing review.",
+    "subtitle": "Tell us about your company and we'll schedule your Free Diagnostic Call, a complimentary 30-minute session.",
     "success": {
       "title": "You're in!",
-      "message": "We'll reach out within one business day to schedule your free diagnostic call."
+      "message": "We'll reach out within one business day to schedule your Free Diagnostic Call."
     },
     "form": {
       "nameLabel": "Full name",
