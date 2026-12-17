@@ -85,7 +85,7 @@
     },
     "positioning": {
       "heading": "Du brauchst kein weiteres Abrechnungstool. Du brauchst eine Preistrategie.",
-      "description": "Paddle, Stripe und Chargebee kümmern sich um die Abrechnungsinfrastruktur. Aber die richtige Infrastruktur mit falscher Preisgestaltung lässt immer noch Umsatz auf dem Tisch liegen. PriceLayer ist die Strategieschicht, die über Ihrem Abrechnungs-Stack sitzt – und stellt sicher, dass jeder Tarif, jedes Feature-Gate und jeder Preispunkt für Wachstum optimiert ist."
+      "description": "Paddle, Stripe und Chargebee übernehmen die Billing-Infrastruktur. Doch die richtige Infrastruktur mit der falschen Preisgestaltung verschenkt trotzdem Umsatz. PriceLayer ist die Strategieebene über Ihrem Billing-Stack – damit jede Tier, jedes Feature-Gating und jeder Preispunkt auf Wachstum optimiert ist."
     },
     "testimonials": {
       "heading": "Vertraut von SaaS-Führungskräften",
@@ -201,10 +201,10 @@
   },
   "SignupPage": {
     "title": "Beginnen Sie mit einer kostenlosen Preisdiagnose.",
-    "subtitle": "Erzählen Sie uns von Ihrem Unternehmen und wir vereinbaren eine kostenlose 30-minütige Preisüberprüfung.",
+    "subtitle": "Erzählen Sie uns von Ihrem Unternehmen, und wir vereinbaren Ihr kostenloses Diagnostik-Gespräch, eine unverbindliche Sitzung von 30 Minuten.",
     "success": {
       "title": "Sie sind dabei!",
-      "message": "Wir melden uns innerhalb eines Geschäftstages bei Ihnen, um Ihren kostenlosen Diagnose-Anruf zu vereinbaren."
+      "message": "Wir melden uns innerhalb eines Werktags, um Ihr kostenloses Diagnostik-Gespräch zu vereinbaren."
     },
     "form": {
       "nameLabel": "Vollständiger Name",

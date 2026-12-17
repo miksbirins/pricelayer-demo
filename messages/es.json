@@ -85,7 +85,7 @@
     },
     "positioning": {
       "heading": "No necesitas otra herramienta de facturación. Necesitas una estrategia de precios.",
-      "description": "Paddle, Stripe y Chargebee manejan la infraestructura de facturación. Pero la infraestructura correcta con los precios incorrectos sigue dejando ingresos sobre la mesa. PriceLayer es la capa de estrategia que se sitúa encima de tu pila de facturación, asegurando que cada nivel, restricción de características y punto de precio esté optimizado para el crecimiento."
+      "description": "Paddle, Stripe y Chargebee se encargan de la infraestructura de facturación. Pero la infraestructura adecuada con una estrategia de precios equivocada sigue dejando dinero sobre la mesa. PriceLayer es la capa estratégica que se sitúa por encima de su infraestructura de facturación, asegurando que cada nivel de precios, cada restricción de funcionalidades por plan y cada punto de precio esté optimizado para crecer."
     },
     "testimonials": {
       "heading": "Confiado por líderes de SaaS",
@@ -201,10 +201,10 @@
   },
   "SignupPage": {
     "title": "Comienza con un diagnóstico de precios gratuito.",
-    "subtitle": "Cuéntanos sobre tu empresa y programaremos una revisión de precios complementaria de 30 minutos.",
+    "subtitle": "Cuéntenos sobre su empresa y programaremos su llamada de diagnóstico gratuita, una sesión complementaria de 30 minutos.",
     "success": {
       "title": "¡Estás dentro!",
-      "message": "Nos pondremos en contacto dentro de un día hábil para programar tu llamada de diagnóstico gratuita."
+      "message": "Nos pondremos en contacto con usted en un plazo de un día hábil para programar su llamada de diagnóstico gratuita."
     },
     "form": {
       "nameLabel": "Nombre completo",
