@@ -1,0 +1,557 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<martif type="TBX-Basic" xml:lang="en">
+  <martifHeader>
+    <fileDesc>
+      <sourceDesc>
+        <p>Exported from Globalize</p>
+      </sourceDesc>
+    </fileDesc>
+  </martifHeader>
+  <text>
+    <body>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>Chargebee</term>
+            <termNote type="partOfSpeech">properNoun</termNote>
+          </tig>
+        </langSet>
+        <langSet xml:lang="ar">
+          <tig>
+            <term>Chargebee</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="de">
+          <tig>
+            <term>Chargebee</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="es">
+          <tig>
+            <term>Chargebee</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="fr">
+          <tig>
+            <term>Chargebee</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>Custom Proposal</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <descrip type="definition">Name of the final stage of PriceLayer's consulting process, rolling out the pricing changes.</descrip>
+          <tig>
+            <term>Deploy</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+        <langSet xml:lang="ar">
+          <tig>
+            <term>Deploy</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="de">
+          <tig>
+            <term>Deploy</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="es">
+          <tig>
+            <term>Deploy</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="fr">
+          <tig>
+            <term>Deploy</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <descrip type="definition">The second phase of the consulting process: designing the new pricing, not visual design.</descrip>
+          <tig>
+            <term>Design</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <descrip type="definition">The first phase of the consulting process: a free assessment of the client's current pricing, not a technical diagnostic.</descrip>
+          <tig>
+            <term>Diagnostic</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+        <langSet xml:lang="fr">
+          <tig>
+            <term>Diagnostic</term>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <descrip type="definition">The first scheduled call with a consultant to assess pricing; 'call' is a conversation, not a function call.</descrip>
+          <tig>
+            <term>Free Diagnostic Call</term>
+            <termNote type="partOfSpeech">noun</termNote>
+            <termNote type="administrativeStatus">preferredTerm-admn-sts</termNote>
+          </tig>
+          <tig>
+            <term>free diagnostic call</term>
+            <termNote type="administrativeStatus">deprecatedTerm-admn-sts</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>LinkedIn</term>
+            <termNote type="partOfSpeech">properNoun</termNote>
+          </tig>
+        </langSet>
+        <langSet xml:lang="ar">
+          <tig>
+            <term>LinkedIn</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="de">
+          <tig>
+            <term>LinkedIn</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="es">
+          <tig>
+            <term>LinkedIn</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="fr">
+          <tig>
+            <term>LinkedIn</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <descrip type="definition">Consulting service that finds revenue leaks in a customer's pricing model.</descrip>
+          <tig>
+            <term>Monetization Audit</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <descrip type="definition">Consulting service on bundling software features into sellable plans, not physical packaging.</descrip>
+          <tig>
+            <term>Packaging Strategy</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>Paddle</term>
+            <termNote type="partOfSpeech">properNoun</termNote>
+          </tig>
+        </langSet>
+        <langSet xml:lang="ar">
+          <tig>
+            <term>Paddle</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="de">
+          <tig>
+            <term>Paddle</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="es">
+          <tig>
+            <term>Paddle</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="fr">
+          <tig>
+            <term>Paddle</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>PriceLayer</term>
+            <termNote type="partOfSpeech">properNoun</termNote>
+          </tig>
+        </langSet>
+        <langSet xml:lang="ar">
+          <tig>
+            <term>PriceLayer</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="de">
+          <tig>
+            <term>PriceLayer</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="es">
+          <tig>
+            <term>PriceLayer</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="fr">
+          <tig>
+            <term>PriceLayer</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <descrip type="definition">Consulting service: designing tiers, feature gating and price points.</descrip>
+          <tig>
+            <term>Pricing Architecture</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>Pricing Insights</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <descrip type="definition">Consulting service of moving existing customers from an old pricing model to a new one.</descrip>
+          <tig>
+            <term>Pricing Migrations</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <descrip type="definition">The consultancy's hands-on service of executing a new pricing strategy with the client.</descrip>
+          <tig>
+            <term>Pricing Transformation</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>Revenue Uplift</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>SaaS</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+        <langSet xml:lang="ar">
+          <tig>
+            <term>SaaS</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="de">
+          <tig>
+            <term>SaaS</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="es">
+          <tig>
+            <term>SaaS</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="fr">
+          <tig>
+            <term>SaaS</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <descrip type="definition">A booked consultation call with the consultancy, not a function call.</descrip>
+          <tig>
+            <term>Strategy Call</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>Stripe</term>
+            <termNote type="partOfSpeech">properNoun</termNote>
+          </tig>
+        </langSet>
+        <langSet xml:lang="ar">
+          <tig>
+            <term>Stripe</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="de">
+          <tig>
+            <term>Stripe</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="es">
+          <tig>
+            <term>Stripe</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="fr">
+          <tig>
+            <term>Stripe</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>Twitter</term>
+            <termNote type="partOfSpeech">properNoun</termNote>
+          </tig>
+        </langSet>
+        <langSet xml:lang="ar">
+          <tig>
+            <term>Twitter</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="de">
+          <tig>
+            <term>Twitter</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="es">
+          <tig>
+            <term>Twitter</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+        <langSet xml:lang="fr">
+          <tig>
+            <term>Twitter</term>
+            <note>Do not translate</note>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>churn</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>competitive benchmarking</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>conjoint analysis</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <descrip type="definition">A consulting project for a client, not user interaction.</descrip>
+          <tig>
+            <term>engagement</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+        <langSet xml:lang="fr">
+          <tig>
+            <term>engagement</term>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <descrip type="definition">The plan for a consulting engagement (project) with a client, not user engagement.</descrip>
+          <tig>
+            <term>engagement plan</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>expansion revenue</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>feature gating</term>
+            <termNote type="partOfSpeech">noun</termNote>
+            <termNote type="administrativeStatus">preferredTerm-admn-sts</termNote>
+          </tig>
+          <tig>
+            <term>feature gate</term>
+            <termNote type="administrativeStatus">deprecatedTerm-admn-sts</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>monetization</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <descrip type="definition">How a SaaS product's features are bundled into plans and tiers, not physical packaging.</descrip>
+          <tig>
+            <term>packaging</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+        <langSet xml:lang="de">
+          <tig>
+            <term>Packaging</term>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>pricing diagnostic</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>pricing strategy</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>quick wins</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>revenue leaks</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <descrip type="definition">A pricing plan level in a SaaS plan structure, not a physical layer.</descrip>
+          <tig>
+            <term>tier</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>tier design</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>value metric</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>value metric analysis</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>willingness-to-pay</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <langSet xml:lang="en">
+          <tig>
+            <term>willingness-to-pay research</term>
+            <termNote type="partOfSpeech">noun</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+    </body>
+  </text>
+</martif>
