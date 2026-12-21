@@ -1,262 +1,262 @@
 {
   "Navigation": {
-    "brandPrice": "Precio",
-    "brandLayer": "Capa",
+    "brandPrice": "Price",
+    "brandLayer": "Layer",
     "home": "Inicio",
-    "about": "Acerca de",
+    "about": "Nosotros",
     "blog": "Blog",
     "contact": "Contacto",
-    "getStarted": "Comenzar",
-    "toggleMenu": "Alternar menú"
+    "getStarted": "Empezar",
+    "toggleMenu": "Mostrar menú"
   },
   "Footer": {
-    "brandPrice": "Precio",
-    "brandLayer": "Capa",
-    "tagline": "Optimización de precios estratégica para empresas B2B SaaS listas para desbloquear ingresos atrapados.",
+    "brandPrice": "Price",
+    "brandLayer": "Layer",
+    "tagline": "Optimización de precios basada en estrategia para empresas B2B SaaS que están listas para liberar ingresos atrapados.",
     "companyHeading": "Empresa",
     "servicesHeading": "Servicios",
     "legalHeading": "Legal",
-    "about": "Acerca de",
+    "about": "Nosotros",
     "blog": "Blog",
     "contact": "Contacto",
-    "pricingArchitecture": "Arquitectura de Precios",
-    "packagingStrategy": "Estrategia de Empaquetamiento",
-    "monetizationAudit": "Auditoría de Monetización",
-    "privacyPolicy": "Política de Privacidad",
-    "termsOfService": "Términos de Servicio",
+    "pricingArchitecture": "Arquitectura de precios",
+    "packagingStrategy": "Estrategia de empaquetado",
+    "monetizationAudit": "Auditoría de monetización",
+    "privacyPolicy": "Política de privacidad",
+    "termsOfService": "Términos del servicio",
     "linkedin": "LinkedIn",
     "twitter": "Twitter",
     "copyright": "PriceLayer. Todos los derechos reservados."
   },
   "CTABanner": {
-    "description": "Únete a cientos de empresas SaaS que ya han transformado sus precios en un motor de crecimiento."
+    "description": "Únase a cientos de empresas SaaS que ya han convertido sus precios en un motor de crecimiento."
   },
   "HomePage": {
     "hero": {
-      "badge": "Consultoría de Precios B2B SaaS",
-      "title": "Tu estrategia de precios está dejando dinero sobre la mesa.",
-      "subtitle": "PriceLayer ayuda a empresas B2B SaaS a desbloquear ingresos atrapados en sus precios. Diseñamos niveles, empaquetamiento y estrategias de monetización que aumentan ingresos y reducen la rotación.",
-      "cta": "Reservar una Llamada Estratégica",
-      "ctaSecondary": "Ver Nuestro Enfoque"
+      "badge": "Consultora de precios para B2B SaaS",
+      "title": "Sus precios están dejando dinero sobre la mesa.",
+      "subtitle": "PriceLayer ayuda a las empresas B2B SaaS a liberar los ingresos atrapados en sus precios. Diseñamos niveles de precios, empaquetado y estrategias de monetización que hacen crecer los ingresos y reducen el churn.",
+      "cta": "Reserve una llamada estratégica",
+      "ctaSecondary": "Conozca nuestro enfoque"
     },
     "stats": {
       "companiesValue": "200+",
-      "companiesLabel": "Empresas SaaS Asesoradas",
-      "revenueValue": "23%",
-      "revenueLabel": "Aumento Promedio de Ingresos",
-      "arrValue": "$2.1B",
-      "arrLabel": "ARR Optimizado",
+      "companiesLabel": "Empresas SaaS asesoradas",
+      "revenueValue": "23 %",
+      "revenueLabel": "Aumento medio de ingresos",
+      "arrValue": "2100 M USD",
+      "arrLabel": "ARR optimizado",
       "migrationsValue": "50+",
-      "migrationsLabel": "Migraciones de Precios Lideradas"
+      "migrationsLabel": "Migraciones de precios dirigidas"
     },
     "services": {
       "heading": "Estrategia de precios, no software de precios",
-      "subheading": "Trabajamos junto a tu equipo para diseñar precios que impulsen el crecimiento. Sin bloqueo de plataforma, sin cuotas de software continuas.",
+      "subheading": "Trabajamos junto a su equipo para diseñar precios que impulsen el crecimiento. Sin dependencia de plataformas ni cuotas de software recurrentes.",
       "architecture": {
-        "title": "Arquitectura de Precios",
-        "description": "Diseña niveles óptimos, restricción de características y puntos de precio respaldados por investigación de disposición a pagar y análisis competitivo."
+        "title": "Arquitectura de precios",
+        "description": "Diseñamos niveles óptimos, restricción de funcionalidades por plan y puntos de precio respaldados por investigación de disposición a pagar y análisis de la competencia."
       },
       "packaging": {
-        "title": "Estrategia de Empaquetamiento",
-        "description": "Agrupa características en paquetes que impulsen ingresos de expansión, reduzcan fricción en la decisión y se alineen con cómo los clientes realmente compran."
+        "title": "Estrategia de empaquetado",
+        "description": "Diseñe un empaquetado que agrupe las funcionalidades en planes, impulse los ingresos por expansión, reduzca la fricción en la decisión y se alinee con la forma en que sus clientes realmente compran."
       },
       "audit": {
-        "title": "Auditoría de Monetización",
-        "description": "Identifica fugas de ingresos en tu modelo actual. Analizamos tus precios, datos de uso y patrones de rotación para encontrar ganancias rápidas."
+        "title": "Auditoría de monetización",
+        "description": "Identificamos las fugas de ingresos en su modelo actual. Analizamos sus precios, datos de uso y patrones de churn para encontrar mejoras rápidas."
       }
     },
     "howItWorks": {
       "heading": "Cómo funciona",
-      "subheading": "Un proceso probado de tres fases que minimiza riesgos y maximiza el impacto."
+      "subheading": "Un proceso probado en tres fases que minimiza el riesgo y maximiza el impacto."
     },
     "steps": {
       "diagnostic": {
         "title": "Diagnóstico",
-        "description": "Auditamos tu estrategia de precios actual, entrevistamos a clientes y comparamos con tu panorama competitivo."
+        "description": "Auditamos sus precios actuales, entrevistamos a clientes y comparamos su posición frente a la competencia."
       },
       "design": {
         "title": "Diseño",
-        "description": "Modelamos y probamos nuevas estructuras de precios, ejecutamos simulaciones y diseñamos empaquetamiento que se alinee con tus métricas de valor."
+        "description": "Modelamos y probamos nuevas estructuras de precios, realizamos simulaciones y diseñamos el empaquetado en función de sus métricas de valor."
       },
       "deploy": {
         "title": "Implementación",
-        "description": "Te ayudamos a desplegar cambios de precios con planes de migración, comunicación de cambios y estrategias de mitigación de rotación."
+        "description": "Le ayudamos a desplegar los cambios de precios con planes de migración, comunicación del cambio y estrategias para mitigar el churn."
       }
     },
     "positioning": {
-      "heading": "No necesitas otra herramienta de facturación. Necesitas una estrategia de precios.",
-      "description": "Paddle, Stripe y Chargebee se encargan de la infraestructura de facturación. Pero la infraestructura adecuada con una estrategia de precios equivocada sigue dejando dinero sobre la mesa. PriceLayer es la capa estratégica que se sitúa por encima de su infraestructura de facturación, asegurando que cada nivel de precios, cada restricción de funcionalidades por plan y cada punto de precio esté optimizado para crecer."
+      "heading": "No necesita otra herramienta de facturación. Necesita una estrategia de precios.",
+      "description": "Paddle, Stripe y Chargebee gestionan la infraestructura de facturación. Pero la infraestructura adecuada con los precios equivocados sigue dejando dinero sobre la mesa. PriceLayer es la capa estratégica que se sitúa por encima de su infraestructura de facturación, garantizando que cada nivel, la restricción de funcionalidades por plan y cada punto de precio estén optimizados para el crecimiento."
     },
     "testimonials": {
-      "heading": "Confiado por líderes de SaaS",
+      "heading": "En la confianza de líderes SaaS",
       "chen": {
-        "quote": "PriceLayer nos ayudó a reestructurar nuestros precios de una tarifa plana a niveles basados en uso. Nuestros ingresos de expansión aumentaron un 34% en el primer trimestre.",
+        "quote": "PriceLayer nos ayudó a pasar de una tarifa plana a niveles basados en el uso. Nuestros ingresos por expansión aumentaron un 34 % en el primer trimestre.",
         "name": "Sarah Chen",
         "title": "VP de Ingresos, DataSync"
       },
       "rivera": {
-        "quote": "Estábamos subvalorando nuestro nivel empresarial en un 40%. La auditoría de PriceLayer se pagó a sí misma en el primer mes.",
+        "quote": "Estábamos cobrando un 40 % menos de lo debido en nuestro nivel enterprise. La auditoría de PriceLayer se pagó sola en el primer mes.",
         "name": "Marcus Rivera",
         "title": "CEO, CloudQueue"
       },
       "okafor": {
-        "quote": "El rediseño del empaquetamiento redujo nuestro ciclo de ventas en dos semanas. Los prospectos podían auto-seleccionar el nivel correcto sin una demostración.",
+        "quote": "El rediseño del empaquetado redujo nuestro ciclo de ventas en dos semanas. Los prospectos podían elegir por sí mismos el plan adecuado sin necesidad de una demo.",
         "name": "Amira Okafor",
         "title": "Directora de Crecimiento, FormStack Pro"
       }
     },
     "cta": {
-      "headline": "¿Listo para dejar de adivinar sobre precios?",
-      "buttonText": "Reservar una Llamada Estratégica Gratuita"
+      "headline": "¿Listo para dejar de adivinar con sus precios?",
+      "buttonText": "Reserve una llamada estratégica gratuita"
     }
   },
   "AboutPage": {
     "mission": {
-      "heading": "Acerca de PriceLayer",
-      "description": "Creemos que los precios son la palanca de crecimiento más subutilizada en SaaS. La mayoría de las empresas dedican meses al producto y minutos a los precios. Existimos para cambiar eso."
+      "heading": "Sobre PriceLayer",
+      "description": "Creemos que el precio es la palanca de crecimiento más infravalorada en SaaS. La mayoría de las empresas dedican meses al producto y minutos a los precios. Existimos para cambiar eso."
     },
     "approach": {
-      "heading": "Nuestro Enfoque",
-      "paragraph1": "PriceLayer combina investigación cuantitativa rigurosa con experiencia profunda en el dominio de SaaS. Cada compromiso comienza con entender a tus clientes, tu panorama competitivo y tus objetivos de crecimiento.",
-      "paragraph2": "Utilizamos una combinación de <strong>comparación competitiva</strong>, <strong>investigación de disposición a pagar</strong> y <strong>análisis de métricas de valor</strong> para diseñar precios que alineen lo que cobras con el valor que tus clientes realmente reciben.",
-      "paragraph3": "El resultado: tasas de conversión más altas, mejor ingresos de expansión, menor rotación y un modelo de precios que escala con tu negocio."
+      "heading": "Nuestro enfoque",
+      "paragraph1": "PriceLayer combina una investigación cuantitativa rigurosa con una profunda experiencia en el ámbito SaaS. Cada proyecto comienza por entender a sus clientes, su panorama competitivo y sus objetivos de crecimiento.",
+      "paragraph2": "Combinamos <strong>análisis comparativo con la competencia</strong>, <strong>investigación de disposición a pagar</strong> y <strong>análisis de la métrica de valor</strong> para diseñar precios que alineen lo que cobra con el valor que sus clientes realmente reciben.",
+      "paragraph3": "El resultado: tasas de conversión más altas, mejores ingresos por expansión, menor churn y un modelo de precios que escala con su negocio."
     },
     "team": {
-      "heading": "Conoce al Equipo",
+      "heading": "Conozca al equipo",
       "voss": {
         "name": "Elena Voss",
-        "title": "Fundadora y Estratega Principal",
-        "bio": "Antigua VP de Precios en una empresa SaaS de $500M ARR. 12 años de experiencia en estrategia de precios B2B y monetización."
+        "title": "Fundadora y estratega principal",
+        "bio": "Ex VP de Pricing en una empresa SaaS con 500 M USD de ARR. 12 años de experiencia en estrategia de precios B2B y monetización."
       },
       "okonkwo": {
         "name": "James Okonkwo",
-        "title": "Analista Senior de Precios",
-        "bio": "Científico de datos convertido en especialista en precios. Construyó modelos de precios para 80+ empresas SaaS en fintech, DevTools y MarTech."
+        "title": "Analista sénior de precios",
+        "bio": "Científico de datos convertido en especialista en precios. Ha construido modelos de precios para más de 80 empresas SaaS de fintech, DevTools y MarTech."
       },
       "sharma": {
         "name": "Priya Sharma",
-        "title": "Líder de Empaquetamiento y GTM",
-        "bio": "10 años en marketing de productos y estrategia de entrada al mercado. Experta en diseño de niveles, restricción de características y comunicación de lanzamiento."
+        "title": "Responsable de Packaging y GTM",
+        "bio": "10 años en marketing de producto y estrategia go-to-market. Experta en diseño de niveles, restricción de funcionalidades por plan y comunicación de lanzamientos."
       },
       "kim": {
         "name": "Daniel Kim",
         "title": "Director de Investigación",
-        "bio": "PhD en Economía del Comportamiento. Lidera investigación de disposición a pagar y análisis conjunto para cada compromiso de cliente."
+        "bio": "Doctor en economía del comportamiento. Dirige la investigación de disposición a pagar y el análisis conjoint en cada proyecto con clientes."
       }
     },
     "values": {
-      "heading": "Nuestros Valores",
+      "heading": "Nuestros valores",
       "evidence": {
-        "title": "Evidencia Sobre Intuición",
-        "description": "Cada recomendación está respaldada por datos: investigación de disposición a pagar, comparación competitiva y análisis de uso. No adivinamos."
+        "title": "Evidencia antes que intuición",
+        "description": "Cada recomendación se respalda con datos: investigación de disposición a pagar, análisis comparativo con la competencia y analítica de uso. No improvisamos."
       },
       "revenue": {
-        "title": "Ingresos Sin Resentimiento",
-        "description": "Los buenos precios generan ingresos y hacen que los clientes sientan que obtienen un trato justo. Optimizamos para confianza a largo plazo, no extracción a corto plazo."
+        "title": "Ingresos sin resentimiento",
+        "description": "Unos buenos precios hacen crecer los ingresos y hacen que los clientes sientan que obtienen un trato justo. Optimizamos para la confianza a largo plazo, no para la extracción a corto plazo."
       },
       "partnership": {
-        "title": "Asociación a Largo Plazo",
-        "description": "Los precios no son un proyecto único. Construimos relaciones continuas y regresamos para revisiones de precios a medida que tu producto y mercado evolucionan."
+        "title": "Colaboración a largo plazo",
+        "description": "Los precios no son un proyecto puntual. Construimos relaciones continuas y volvemos para revisar los precios a medida que su producto y su mercado evolucionan."
       }
     },
     "cta": {
-      "headline": "¿Quieres trabajar con nosotros?",
-      "buttonText": "Ponte en Contacto"
+      "headline": "¿Quiere trabajar con nosotros?",
+      "buttonText": "Póngase en contacto"
     }
   },
   "ContactPage": {
-    "title": "Hablemos sobre precios.",
-    "subtitle": "Cuéntanos sobre tu empresa y nos pondremos en contacto dentro de un día hábil.",
+    "title": "Hablemos de precios.",
+    "subtitle": "Cuéntenos sobre su empresa y le responderemos en un plazo de un día laborable.",
     "success": {
       "title": "¡Mensaje recibido!",
-      "message": "Nos pondremos en contacto dentro de un día hábil."
+      "message": "Le responderemos en un plazo de un día laborable."
     },
     "form": {
       "nameLabel": "Nombre",
-      "namePlaceholder": "Tu nombre",
-      "emailLabel": "Correo Electrónico",
-      "emailPlaceholder": "tu@empresa.com",
+      "namePlaceholder": "Su nombre",
+      "emailLabel": "Correo electrónico",
+      "emailPlaceholder": "usted@empresa.com",
       "companyLabel": "Empresa",
       "companyPlaceholder": "Nombre de la empresa",
       "sizeLabel": "Tamaño de la empresa",
-      "sizePlaceholder": "Selecciona tamaño",
+      "sizePlaceholder": "Seleccione el tamaño",
       "messageLabel": "Mensaje",
-      "messagePlaceholder": "Cuéntanos sobre tu desafío de precios...",
-      "submitButton": "Enviar Mensaje"
+      "messagePlaceholder": "Cuéntenos su desafío en materia de precios...",
+      "submitButton": "Enviar mensaje"
     },
     "companySizes": {
-      "1to10": "1-10 empleados",
-      "11to50": "11-50 empleados",
-      "51to200": "51-200 empleados",
-      "201to1000": "201-1000 empleados",
-      "1000plus": "1000+ empleados"
+      "1to10": "De 1 a 10 empleados",
+      "11to50": "De 11 a 50 empleados",
+      "51to200": "De 51 a 200 empleados",
+      "201to1000": "De 201 a 1000 empleados",
+      "1000plus": "Más de 1000 empleados"
     },
     "sidebar": {
-      "emailTitle": "Envíanos un correo",
+      "emailTitle": "Escríbanos",
       "responseTimeTitle": "Tiempo de respuesta",
-      "responseTimeText": "Respondemos dentro de un día hábil, generalmente más rápido.",
+      "responseTimeText": "Respondemos en un plazo de un día laborable, normalmente antes.",
       "expectTitle": "Qué esperar",
-      "expectText": "Una llamada introductoria de 30 minutos para entender tu modelo de precios actual, desafíos y objetivos de crecimiento. Sin presentación, solo una conversación."
+      "expectText": "Una Llamada de Diagnóstico Gratuita de 30 minutos para entender su modelo de precios actual, sus desafíos y sus objetivos de crecimiento. Sin presiones comerciales, solo una conversación."
     }
   },
   "SignupPage": {
-    "title": "Comienza con un diagnóstico de precios gratuito.",
-    "subtitle": "Cuéntenos sobre su empresa y programaremos su llamada de diagnóstico gratuita, una sesión complementaria de 30 minutos.",
+    "title": "Empiece con un diagnóstico de precios gratuito.",
+    "subtitle": "Cuéntenos sobre su empresa y programaremos su Llamada de Diagnóstico Gratuita, una sesión complementaria de 30 minutos.",
     "success": {
-      "title": "¡Estás dentro!",
-      "message": "Nos pondremos en contacto con usted en un plazo de un día hábil para programar su llamada de diagnóstico gratuita."
+      "title": "¡Está dentro!",
+      "message": "Nos pondremos en contacto con usted en un plazo de un día laborable para programar su Llamada de Diagnóstico Gratuita."
     },
     "form": {
       "nameLabel": "Nombre completo",
-      "namePlaceholder": "Tu nombre completo",
-      "emailLabel": "Correo de trabajo",
-      "emailPlaceholder": "tu@empresa.com",
+      "namePlaceholder": "Su nombre completo",
+      "emailLabel": "Correo electrónico profesional",
+      "emailPlaceholder": "usted@empresa.com",
       "companyLabel": "Nombre de la empresa",
       "companyPlaceholder": "Nombre de la empresa",
       "arrLabel": "Rango de ARR actual",
-      "arrPlaceholder": "Selecciona rango",
-      "challengeLabel": "Mayor desafío de precios",
-      "challengePlaceholder": "p. ej. No estamos seguros de si nuestros niveles son correctos, creemos que estamos subvalorando el nivel empresarial...",
-      "submitButton": "Solicitar Diagnóstico Gratuito"
+      "arrPlaceholder": "Seleccione un rango",
+      "challengeLabel": "Mayor desafío en materia de precios",
+      "challengePlaceholder": "p. ej. No estamos seguros de si nuestros niveles son los adecuados; creemos que estamos cobrando de menos el nivel enterprise...",
+      "submitButton": "Solicite una Llamada de Diagnóstico Gratuita"
     },
     "arrRanges": {
-      "preRevenue": "Pre-ingresos",
-      "0to1m": "$0 - $1M ARR",
-      "1mTo5m": "$1M - $5M ARR",
-      "5mTo20m": "$5M - $20M ARR",
-      "20mTo100m": "$20M - $100M ARR",
-      "100mPlus": "$100M+ ARR"
+      "preRevenue": "Sin ingresos todavía",
+      "0to1m": "De 0 a 1 M USD de ARR",
+      "1mTo5m": "De 1 M a 5 M USD de ARR",
+      "5mTo20m": "De 5 M a 20 M USD de ARR",
+      "20mTo100m": "De 20 M a 100 M USD de ARR",
+      "100mPlus": "Más de 100 M USD de ARR"
     },
     "nextSteps": {
-      "heading": "¿Qué sucede después?",
+      "heading": "¿Qué pasa después?",
       "diagnostic": {
-        "title": "Llamada de Diagnóstico Gratuita",
-        "description": "Revisamos tu modelo de precios actual, identificamos ganancias rápidas y evaluamos la oportunidad."
+        "title": "Llamada de diagnóstico gratuita",
+        "description": "Revisamos su modelo de precios actual, identificamos mejoras rápidas y evaluamos la oportunidad."
       },
       "proposal": {
-        "title": "Propuesta Personalizada",
-        "description": "Basándonos en el diagnóstico, construimos un plan de compromiso personalizado con entregables y cronograma claros."
+        "title": "Propuesta personalizada",
+        "description": "Con base en el diagnóstico, diseñamos un plan de proyecto a medida, con entregables y plazos claros."
       },
       "transformation": {
-        "title": "Transformación de Precios",
-        "description": "Ejecutamos la estrategia juntos, desde la investigación hasta el diseño y el apoyo en el lanzamiento."
+        "title": "Transformación de precios",
+        "description": "Ejecutamos la estrategia juntos, desde la investigación y el diseño hasta el apoyo en la implementación."
       }
     }
   },
   "BlogPage": {
-    "title": "Perspectivas de Precios",
-    "subtitle": "Pensamiento práctico sobre estrategia de precios, empaquetamiento y monetización de SaaS.",
+    "title": "Análisis de precios",
+    "subtitle": "Reflexiones prácticas sobre precios, empaquetado y estrategia de monetización en SaaS.",
     "readMore": "Leer más",
     "metadata": {
       "title": "Blog — PriceLayer",
-      "description": "Perspectivas sobre estrategia de precios B2B SaaS, empaquetamiento y monetización del equipo de PriceLayer."
+      "description": "Análisis sobre estrategia de precios, empaquetado y monetización en B2B SaaS, del equipo de PriceLayer."
     }
   },
   "BlogPost": {
-    "backToBlog": "Volver al Blog",
+    "backToBlog": "Volver al blog",
     "cta": {
-      "headline": "¿Quieres consejos de precios adaptados a tu negocio?",
-      "buttonText": "Reservar un Diagnóstico Gratuito"
+      "headline": "¿Quiere consejos de precios adaptados a su negocio?",
+      "buttonText": "Reserve una Llamada de Diagnóstico Gratuita"
     }
   }
 }

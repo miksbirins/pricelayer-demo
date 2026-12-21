@@ -1,6 +1,6 @@
 {
   "Navigation": {
-    "brandPrice": "Preis",
+    "brandPrice": "Price",
     "brandLayer": "Layer",
     "home": "Startseite",
     "about": "Über uns",
@@ -10,11 +10,11 @@
     "toggleMenu": "Menü umschalten"
   },
   "Footer": {
-    "brandPrice": "Preis",
+    "brandPrice": "Price",
     "brandLayer": "Layer",
-    "tagline": "Strategiegestützte Preisoptimierung für B2B-SaaS-Unternehmen, die verborgene Einnahmen freisetzen möchten.",
+    "tagline": "Strategiegetriebene Preisoptimierung für B2B-SaaS-Unternehmen, die verschenkten Umsatz heben wollen.",
     "companyHeading": "Unternehmen",
-    "servicesHeading": "Dienstleistungen",
+    "servicesHeading": "Leistungen",
     "legalHeading": "Rechtliches",
     "about": "Über uns",
     "blog": "Blog",
@@ -22,241 +22,241 @@
     "pricingArchitecture": "Preisarchitektur",
     "packagingStrategy": "Packaging-Strategie",
     "monetizationAudit": "Monetarisierungs-Audit",
-    "privacyPolicy": "Datenschutzrichtlinie",
+    "privacyPolicy": "Datenschutzerklärung",
     "termsOfService": "Nutzungsbedingungen",
     "linkedin": "LinkedIn",
     "twitter": "Twitter",
     "copyright": "PriceLayer. Alle Rechte vorbehalten."
   },
   "CTABanner": {
-    "description": "Schließen Sie sich Hunderten von SaaS-Unternehmen an, die ihre Preisgestaltung bereits in ein Wachstumsmotor verwandelt haben."
+    "description": "Schließen Sie sich Hunderten SaaS-Unternehmen an, die ihre Preisgestaltung bereits in einen Wachstumsmotor verwandelt haben."
   },
   "HomePage": {
     "hero": {
       "badge": "B2B-SaaS-Preisberatung",
-      "title": "Ihre Preisgestaltung lässt Geld auf dem Tisch liegen.",
-      "subtitle": "PriceLayer hilft B2B-SaaS-Unternehmen, in ihrer Preisgestaltung gebundene Einnahmen freizusetzen. Wir gestalten Tarife, Pakete und Monetarisierungsstrategien, die Einnahmen steigern und Abwanderung reduzieren.",
+      "title": "Ihre Preisgestaltung verschenkt Umsatz.",
+      "subtitle": "PriceLayer hilft B2B-SaaS-Unternehmen, Umsatz freizusetzen, der in ihrer Preisgestaltung steckt. Wir entwickeln Preis-Tiers, Packaging und Monetarisierungsstrategien, die Umsatz steigern und Churn senken.",
       "cta": "Strategiegespräch buchen",
-      "ctaSecondary": "Unseren Ansatz ansehen"
+      "ctaSecondary": "So gehen wir vor"
     },
     "stats": {
       "companiesValue": "200+",
-      "companiesLabel": "Beratene SaaS-Unternehmen",
-      "revenueValue": "23%",
-      "revenueLabel": "Durchschnittliche Umsatzsteigerung",
-      "arrValue": "2,1 Mrd. $",
-      "arrLabel": "Optimierter ARR",
+      "companiesLabel": "beratene SaaS-Unternehmen",
+      "revenueValue": "23 %",
+      "revenueLabel": "Ø Umsatzsteigerung",
+      "arrValue": "2,1 Mrd. US-Dollar",
+      "arrLabel": "optimierter ARR",
       "migrationsValue": "50+",
-      "migrationsLabel": "Durchgeführte Preiswechsel"
+      "migrationsLabel": "geleitete Preismigrationen"
     },
     "services": {
-      "heading": "Preisstrategie, keine Preis-Software",
-      "subheading": "Wir arbeiten mit Ihrem Team zusammen, um Preise zu gestalten, die Wachstum fördern. Keine Plattformbindung, keine laufenden Softwaregebühren.",
+      "heading": "Preisstrategie statt Preissoftware",
+      "subheading": "Wir arbeiten an Ihrer Seite und entwickeln eine Preisgestaltung, die Wachstum antreibt. Keine Plattformbindung, keine laufenden Softwaregebühren.",
       "architecture": {
         "title": "Preisarchitektur",
-        "description": "Gestalten Sie optimale Tarife, Feature-Gating und Preispunkte, gestützt durch Zahlungsbereitschaftsforschung und Wettbewerbsanalyse."
+        "description": "Wir entwickeln optimale Tiers, Feature Gating und Preispunkte – fundiert durch Zahlungsbereitschaftsanalysen und Wettbewerbsbenchmarks."
       },
       "packaging": {
         "title": "Packaging-Strategie",
-        "description": "Bündeln Sie Funktionen in Pakete, die Expansionsumsätze fördern, Entscheidungshürden senken und mit der tatsächlichen Kaufweise Ihrer Kunden übereinstimmen."
+        "description": "Wir gestalten Packaging, das Features zu Paketen bündelt, Zusatzumsatz schafft, Entscheidungen erleichtert und sich an der tatsächlichen Kaufweise Ihrer Kunden ausrichtet."
       },
       "audit": {
         "title": "Monetarisierungs-Audit",
-        "description": "Identifizieren Sie Umsatzlecks in Ihrem aktuellen Modell. Wir analysieren Ihre Preisgestaltung, Nutzungsdaten und Abwanderungsmuster, um schnelle Gewinne zu finden."
+        "description": "Wir decken Umsatzlecks in Ihrem aktuellen Modell auf. Wir analysieren Ihre Preisgestaltung, Nutzungsdaten und Churn-Muster, um schnelle Hebel zu finden."
       }
     },
     "howItWorks": {
-      "heading": "So funktioniert es",
-      "subheading": "Ein bewährter dreiphasiger Prozess, der Risiken minimiert und Auswirkungen maximiert."
+      "heading": "So funktioniert’s",
+      "subheading": "Ein bewährter Prozess in drei Phasen, der Risiken minimiert und die Wirkung maximiert."
     },
     "steps": {
       "diagnostic": {
         "title": "Diagnose",
-        "description": "Wir überprüfen Ihre aktuelle Preisgestaltung, führen Kundengespräche und vergleichen Ihre Wettbewerbslandschaft."
+        "description": "Wir prüfen Ihre aktuelle Preisgestaltung, befragen Kunden und vergleichen Sie mit Ihrem Wettbewerbsumfeld."
       },
       "design": {
-        "title": "Gestaltung",
-        "description": "Wir modellieren und testen neue Preisstrukturen, führen Simulationen durch und gestalten Pakete, die Ihren Wertkennzahlen entsprechen."
+        "title": "Design",
+        "description": "Wir modellieren und testen neue Preisstrukturen, führen Simulationen durch und entwickeln ein Packaging, das sich an Ihren Wertmetriken orientiert."
       },
       "deploy": {
-        "title": "Umsetzung",
-        "description": "Wir unterstützen Sie bei der Einführung von Preisänderungen mit Migrationsplänen, Änderungskommunikation und Abwanderungsminderungsstrategien."
+        "title": "Deploy",
+        "description": "Wir unterstützen Sie beim Ausrollen der Preisänderungen mit Migrationsplänen, Kommunikationskonzepten und Strategien zur Eindämmung von Churn."
       }
     },
     "positioning": {
-      "heading": "Du brauchst kein weiteres Abrechnungstool. Du brauchst eine Preistrategie.",
-      "description": "Paddle, Stripe und Chargebee übernehmen die Billing-Infrastruktur. Doch die richtige Infrastruktur mit der falschen Preisgestaltung verschenkt trotzdem Umsatz. PriceLayer ist die Strategieebene über Ihrem Billing-Stack – damit jede Tier, jedes Feature-Gating und jeder Preispunkt auf Wachstum optimiert ist."
+      "heading": "Sie brauchen kein weiteres Abrechnungstool. Sie brauchen eine Preisstrategie.",
+      "description": "Paddle, Stripe und Chargebee übernehmen die Abrechnungsinfrastruktur. Doch selbst die beste Infrastruktur verschenkt Umsatz, wenn die Preisgestaltung nicht stimmt. PriceLayer ist die Strategieebene über Ihrem Billing-Stack – sie sorgt dafür, dass jedes Tier, jedes Feature Gating und jeder Preispunkt auf Wachstum ausgerichtet ist."
     },
     "testimonials": {
       "heading": "Vertraut von SaaS-Führungskräften",
       "chen": {
-        "quote": "PriceLayer half uns, unsere Preisgestaltung von einer Pauschalgebühr auf nutzungsbasierte Tarife umzustrukturieren. Unsere Expansionsumsätze stiegen im ersten Quartal um 34 %.",
+        "quote": "PriceLayer hat uns geholfen, unsere Preisgestaltung von einem Pauschalpreis auf nutzungsbasierte Tiers umzustellen. Unser Expansionsumsatz ist im ersten Quartal um 34 % gestiegen.",
         "name": "Sarah Chen",
-        "title": "VP of Revenue, DataSync"
+        "title": "VP Revenue, DataSync"
       },
       "rivera": {
-        "quote": "Wir unterpreisten unseren Enterprise-Tarif um 40 %. Das Audit von PriceLayer zahlte sich im ersten Monat aus.",
+        "quote": "Wir hatten unser Enterprise-Tier um 40 % zu günstig angesetzt. Der Audit von PriceLayer hat sich schon im ersten Monat bezahlt gemacht.",
         "name": "Marcus Rivera",
         "title": "CEO, CloudQueue"
       },
       "okafor": {
-        "quote": "Das Packaging-Redesign verkürzte unseren Verkaufszyklus um zwei Wochen. Interessenten konnten den richtigen Tarif ohne Demo selbst auswählen.",
+        "quote": "Das überarbeitete Packaging hat unseren Verkaufszyklus um zwei Wochen verkürzt. Interessenten können ohne Demo selbst das passende Tier wählen.",
         "name": "Amira Okafor",
         "title": "Head of Growth, FormStack Pro"
       }
     },
     "cta": {
-      "headline": "Bereit, mit dem Raten bei der Preisgestaltung aufzuhören?",
+      "headline": "Bereit, bei der Preisgestaltung nicht mehr zu raten?",
       "buttonText": "Kostenloses Strategiegespräch buchen"
     }
   },
   "AboutPage": {
     "mission": {
       "heading": "Über PriceLayer",
-      "description": "Wir glauben, dass Preisgestaltung der am meisten untergenutzten Wachstumshebel in SaaS ist. Die meisten Unternehmen verbringen Monate mit dem Produkt und Minuten mit der Preisgestaltung. Wir existieren, um das zu ändern."
+      "description": "Wir sind überzeugt: Preisgestaltung ist der am meisten unterschätzte Wachstumshebel im SaaS-Bereich. Die meisten Unternehmen investieren Monate in das Produkt und Minuten in den Preis. Genau das wollen wir ändern."
     },
     "approach": {
-      "heading": "Unser Ansatz",
-      "paragraph1": "PriceLayer kombiniert rigorose quantitative Forschung mit tiefem SaaS-Fachwissen. Jedes Engagement beginnt damit, Ihre Kunden, Ihre Wettbewerbslandschaft und Ihre Wachstumsziele zu verstehen.",
-      "paragraph2": "Wir nutzen eine Kombination aus <strong>Wettbewerbsvergleich</strong>, <strong>Zahlungsbereitschaftsforschung</strong> und <strong>Value-Metrik-Analyse</strong>, um eine Preisgestaltung zu entwickeln, die Deine Gebühren mit dem Wert abgleicht, den Deine Kunden tatsächlich erhalten.",
-      "paragraph3": "Das Ergebnis: höhere Konversionsraten, bessere Expansionsumsätze, niedrigere Abwanderung und ein Preismodell, das mit Ihrem Geschäft skaliert."
+      "heading": "So gehen wir vor",
+      "paragraph1": "PriceLayer verbindet fundierte quantitative Forschung mit tiefem SaaS-Fachwissen. Jedes Projekt beginnt damit, Ihre Kunden, Ihr Wettbewerbsumfeld und Ihre Wachstumsziele zu verstehen.",
+      "paragraph2": "Wir kombinieren <strong>Wettbewerbs-Benchmarking</strong>, <strong>Zahlungsbereitschaftsanalysen</strong> und <strong>Wertmetrik-Analysen</strong>, um eine Preisgestaltung zu entwickeln, die das, was Sie verlangen, mit dem Wert abgleicht, den Ihre Kunden tatsächlich erhalten.",
+      "paragraph3": "Das Ergebnis: höhere Conversion-Raten, mehr Expansionsumsatz, weniger Churn und ein Preismodell, das mit Ihrem Geschäft mitwächst."
     },
     "team": {
-      "heading": "Lernen Sie das Team kennen",
+      "heading": "Das Team",
       "voss": {
         "name": "Elena Voss",
-        "title": "Gründer & Lead Strategist",
-        "bio": "Ehemaliger VP of Pricing bei einem SaaS-Unternehmen mit 500 Millionen Dollar ARR. 12 Jahre Erfahrung in B2B-Preisstrategie und Monetarisierung."
+        "title": "Gründerin & Lead Strategin",
+        "bio": "Ehemalige VP Pricing bei einem SaaS-Unternehmen mit 500 Mio. US-Dollar ARR. 12 Jahre Erfahrung in B2B-Preisstrategie und Monetarisierung."
       },
       "okonkwo": {
         "name": "James Okonkwo",
         "title": "Senior Pricing Analyst",
-        "bio": "Datenwissenschaftler, der sich auf Preisgestaltung spezialisiert hat. Hat Preismodelle für über 80 SaaS-Unternehmen in Fintech, DevTools und MarTech entwickelt."
+        "bio": "Data Scientist, der zum Pricing-Spezialisten wurde. Hat Preismodelle für über 80 SaaS-Unternehmen in den Bereichen Fintech, DevTools und MarTech entwickelt."
       },
       "sharma": {
         "name": "Priya Sharma",
         "title": "Packaging & GTM Lead",
-        "bio": "10 Jahre in Produktmarketing und Go-to-Market-Strategie. Experte in Tarifgestaltung, Feature-Gating und Launch-Kommunikation."
+        "bio": "10 Jahre Erfahrung in Product Marketing und Go-to-Market-Strategie. Expertin für Tier-Design, Feature Gating und Launch-Kommunikation."
       },
       "kim": {
         "name": "Daniel Kim",
         "title": "Research Director",
-        "bio": "PhD in Verhaltensökonomie. Leitet Zahlungsbereitschaftsforschung und Conjoint-Analyse für jedes Kundenengagement."
+        "bio": "Promoviert in Verhaltensökonomie. Verantwortet Zahlungsbereitschaftsforschung und Conjoint-Analysen für jedes Kundenprojekt."
       }
     },
     "values": {
       "heading": "Unsere Werte",
       "evidence": {
-        "title": "Evidenz vor Intuition",
-        "description": "Jede Empfehlung wird durch Daten gestützt – Zahlungsbereitschaftsforschung, Wettbewerbsbenchmarking und Nutzungsanalysen. Wir raten nicht."
+        "title": "Fakten statt Bauchgefühl",
+        "description": "Jede Empfehlung stützt sich auf Daten – Zahlungsbereitschaftsforschung, Wettbewerbs-Benchmarks und Nutzungsanalysen. Wir raten nicht."
       },
       "revenue": {
-        "title": "Umsatz ohne Groll",
-        "description": "Gute Preisgestaltung steigert Umsätze und lässt Kunden das Gefühl haben, ein faires Geschäft zu machen. Wir optimieren für langfristiges Vertrauen, nicht kurzfristige Ausbeutung."
+        "title": "Umsatz ohne Verdruss",
+        "description": "Gute Preisgestaltung steigert den Umsatz und gibt Kunden das Gefühl, fair behandelt zu werden. Wir optimieren auf langfristiges Vertrauen, nicht auf kurzfristige Abschöpfung."
       },
       "partnership": {
         "title": "Langfristige Partnerschaft",
-        "description": "Preisgestaltung ist kein einmaliges Projekt. Wir bauen laufende Beziehungen auf und kehren für Preisüberprüfungen zurück, wenn sich Ihr Produkt und Markt entwickeln."
+        "description": "Preisgestaltung ist kein einmaliges Projekt. Wir bauen dauerhafte Beziehungen auf und begleiten Sie bei Preisüberprüfungen, wenn sich Ihr Produkt und Ihr Markt weiterentwickeln."
       }
     },
     "cta": {
-      "headline": "Möchten Sie mit uns zusammenarbeiten?",
-      "buttonText": "Kontaktieren Sie uns"
+      "headline": "Möchten Sie mit uns arbeiten?",
+      "buttonText": "Kontakt aufnehmen"
     }
   },
   "ContactPage": {
-    "title": "Lassen Sie uns über Preisgestaltung sprechen.",
-    "subtitle": "Erzählen Sie uns von Ihrem Unternehmen und wir melden uns innerhalb eines Geschäftstages bei Ihnen.",
+    "title": "Lassen Sie uns über Preise sprechen.",
+    "subtitle": "Erzählen Sie uns von Ihrem Unternehmen, und wir melden uns innerhalb eines Werktags bei Ihnen.",
     "success": {
       "title": "Nachricht erhalten!",
-      "message": "Wir melden uns innerhalb eines Geschäftstages bei Ihnen."
+      "message": "Wir melden uns innerhalb eines Werktags bei Ihnen."
     },
     "form": {
       "nameLabel": "Name",
       "namePlaceholder": "Ihr Name",
       "emailLabel": "E-Mail",
-      "emailPlaceholder": "you@company.com",
+      "emailPlaceholder": "sie@unternehmen.de",
       "companyLabel": "Unternehmen",
       "companyPlaceholder": "Unternehmensname",
       "sizeLabel": "Unternehmensgröße",
       "sizePlaceholder": "Größe auswählen",
       "messageLabel": "Nachricht",
-      "messagePlaceholder": "Erzählen Sie uns von Ihrer Preisherausforderung...",
+      "messagePlaceholder": "Erzählen Sie uns von Ihrer Preisherausforderung …",
       "submitButton": "Nachricht senden"
     },
     "companySizes": {
-      "1to10": "1–10 Mitarbeiter",
-      "11to50": "11–50 Mitarbeiter",
-      "51to200": "51–200 Mitarbeiter",
-      "201to1000": "201–1000 Mitarbeiter",
-      "1000plus": "1000+ Mitarbeiter"
+      "1to10": "1–10 Mitarbeitende",
+      "11to50": "11–50 Mitarbeitende",
+      "51to200": "51–200 Mitarbeitende",
+      "201to1000": "201–1.000 Mitarbeitende",
+      "1000plus": "Über 1.000 Mitarbeitende"
     },
     "sidebar": {
-      "emailTitle": "Schreiben Sie uns",
-      "responseTimeTitle": "Antwortzeit",
-      "responseTimeText": "Wir antworten innerhalb eines Geschäftstages, normalerweise schneller.",
+      "emailTitle": "Schreiben Sie uns eine E-Mail",
+      "responseTimeTitle": "Reaktionszeit",
+      "responseTimeText": "Wir antworten innerhalb eines Werktags, meist schneller.",
       "expectTitle": "Was Sie erwartet",
-      "expectText": "Ein 30-minütiges Einführungsgespräch, um Ihr aktuelles Preismodell, Herausforderungen und Wachstumsziele zu verstehen. Kein Pitch, nur ein Gespräch."
+      "expectText": "Ein 30-minütiges Free Diagnostic Call, in dem wir Ihr aktuelles Preismodell, Ihre Herausforderungen und Ihre Wachstumsziele besprechen. Kein Verkaufsgespräch, nur ein Austausch auf Augenhöhe."
     }
   },
   "SignupPage": {
-    "title": "Beginnen Sie mit einer kostenlosen Preisdiagnose.",
-    "subtitle": "Erzählen Sie uns von Ihrem Unternehmen, und wir vereinbaren Ihr kostenloses Diagnostik-Gespräch, eine unverbindliche Sitzung von 30 Minuten.",
+    "title": "Starten Sie mit einer kostenlosen Preisdiagnose.",
+    "subtitle": "Erzählen Sie uns von Ihrem Unternehmen, und wir vereinbaren Ihr kostenloses Diagnosegespräch – eine kostenlose 30-minütige Sitzung.",
     "success": {
       "title": "Sie sind dabei!",
-      "message": "Wir melden uns innerhalb eines Werktags, um Ihr kostenloses Diagnostik-Gespräch zu vereinbaren."
+      "message": "Wir melden uns innerhalb eines Werktags, um Ihr kostenloses Diagnosegespräch zu vereinbaren."
     },
     "form": {
       "nameLabel": "Vollständiger Name",
       "namePlaceholder": "Ihr vollständiger Name",
-      "emailLabel": "Geschäfts-E-Mail",
-      "emailPlaceholder": "you@company.com",
+      "emailLabel": "Geschäftliche E-Mail",
+      "emailPlaceholder": "sie@unternehmen.de",
       "companyLabel": "Unternehmensname",
       "companyPlaceholder": "Unternehmensname",
-      "arrLabel": "Aktueller ARR-Bereich",
-      "arrPlaceholder": "Bereich auswählen",
+      "arrLabel": "Aktuelle ARR-Spanne",
+      "arrPlaceholder": "Spanne auswählen",
       "challengeLabel": "Größte Preisherausforderung",
-      "challengePlaceholder": "z. B. Wir sind uns nicht sicher, ob unsere Tarife richtig sind, wir denken, dass wir Enterprise unterpreisen...",
-      "submitButton": "Kostenlose Diagnose anfordern"
+      "challengePlaceholder": "z. B. Wir sind nicht sicher, ob unsere Tiers stimmen, und wir glauben, dass wir Enterprise zu günstig anbieten …",
+      "submitButton": "Free Diagnostic Call anfordern"
     },
     "arrRanges": {
-      "preRevenue": "Vor Umsatzgenerierung",
-      "0to1m": "$0 – $1 Mio. ARR",
-      "1mTo5m": "$1 Mio. – $5 Mio. ARR",
-      "5mTo20m": "$5 Mio. – $20 Mio. ARR",
-      "20mTo100m": "$20 Mio. – $100 Mio. ARR",
-      "100mPlus": "$100 Mio.+ ARR"
+      "preRevenue": "Noch kein Umsatz",
+      "0to1m": "0 – 1 Mio. US-Dollar ARR",
+      "1mTo5m": "1 – 5 Mio. US-Dollar ARR",
+      "5mTo20m": "5 – 20 Mio. US-Dollar ARR",
+      "20mTo100m": "20 – 100 Mio. US-Dollar ARR",
+      "100mPlus": "Über 100 Mio. US-Dollar ARR"
     },
     "nextSteps": {
-      "heading": "Was kommt als Nächstes?",
+      "heading": "Wie geht es weiter?",
       "diagnostic": {
         "title": "Kostenloses Diagnose-Gespräch",
-        "description": "Wir überprüfen Ihr aktuelles Preismodell, identifizieren schnelle Gewinne und bewerten die Gelegenheit."
+        "description": "Wir prüfen Ihr aktuelles Preismodell, finden schnelle Hebel und bewerten das Potenzial."
       },
       "proposal": {
-        "title": "Maßgeschneiderter Vorschlag",
-        "description": "Basierend auf der Diagnose erstellen wir einen maßgeschneiderten Engagement-Plan mit klaren Lieferergebnissen und Zeitplan."
+        "title": "Individuelles Angebot",
+        "description": "Auf Basis der Diagnose erstellen wir ein maßgeschneidertes Engagement mit klaren Ergebnissen und Zeitplan."
       },
       "transformation": {
         "title": "Preistransformation",
-        "description": "Wir führen die Strategie gemeinsam aus – von der Forschung über die Gestaltung bis zur Rollout-Unterstützung."
+        "description": "Wir setzen die Strategie gemeinsam um – von der Forschung über das Design bis zur Begleitung beim Rollout."
       }
     }
   },
   "BlogPage": {
-    "title": "Preis-Insights",
-    "subtitle": "Praktisches Denken zu SaaS-Preisgestaltung, Packaging und Monetarisierungsstrategie.",
-    "readMore": "Mehr lesen",
+    "title": "Pricing-Insights",
+    "subtitle": "Praxisnahe Impulse zu SaaS-Preisgestaltung, Packaging und Monetarisierungsstrategie.",
+    "readMore": "Weiterlesen",
     "metadata": {
-      "title": "Blog — PriceLayer",
-      "description": "Einblicke in B2B-SaaS-Preisstrategien, Packaging und Monetarisierung vom PriceLayer-Team."
+      "title": "Blog – PriceLayer",
+      "description": "Einblicke in B2B-SaaS-Preisstrategie, Packaging und Monetarisierung vom PriceLayer-Team."
     }
   },
   "BlogPost": {
     "backToBlog": "Zurück zum Blog",
     "cta": {
-      "headline": "Möchten Sie Preisberatung, die auf Ihr Geschäft zugeschnitten ist?",
-      "buttonText": "Kostenlose Diagnose buchen"
+      "headline": "Suchen Sie Preisberatung, die genau zu Ihrem Geschäft passt?",
+      "buttonText": "Free Diagnostic Call vereinbaren"
     }
   }
 }
