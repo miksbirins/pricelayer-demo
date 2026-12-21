@@ -1,7 +1,7 @@
 {
   "Navigation": {
-    "brandPrice": "Prix",
-    "brandLayer": "Couche",
+    "brandPrice": "Price",
+    "brandLayer": "Layer",
     "home": "Accueil",
     "about": "À propos",
     "blog": "Blog",
@@ -10,9 +10,9 @@
     "toggleMenu": "Ouvrir le menu"
   },
   "Footer": {
-    "brandPrice": "Prix",
-    "brandLayer": "Couche",
-    "tagline": "Optimisation tarifaire stratégique pour les entreprises SaaS B2B prêtes à débloquer les revenus captifs.",
+    "brandPrice": "Price",
+    "brandLayer": "Layer",
+    "tagline": "Optimisation tarifaire pilotée par la stratégie pour les entreprises SaaS B2B prêtes à récupérer le revenu bloqué.",
     "companyHeading": "Entreprise",
     "servicesHeading": "Services",
     "legalHeading": "Mentions légales",
@@ -20,156 +20,156 @@
     "blog": "Blog",
     "contact": "Contact",
     "pricingArchitecture": "Architecture tarifaire",
-    "packagingStrategy": "Stratégie d'emballage",
+    "packagingStrategy": "Stratégie de packaging",
     "monetizationAudit": "Audit de monétisation",
     "privacyPolicy": "Politique de confidentialité",
-    "termsOfService": "Conditions d'utilisation",
+    "termsOfService": "Conditions d’utilisation",
     "linkedin": "LinkedIn",
     "twitter": "Twitter",
     "copyright": "PriceLayer. Tous droits réservés."
   },
   "CTABanner": {
-    "description": "Rejoignez des centaines d'entreprises SaaS qui ont déjà transformé leur tarification en moteur de croissance."
+    "description": "Rejoignez des centaines d’entreprises SaaS qui ont déjà transformé leur pricing en moteur de croissance."
   },
   "HomePage": {
     "hero": {
-      "badge": "Cabinet de conseil en tarification B2B SaaS",
-      "title": "Votre tarification laisse de l'argent sur la table.",
-      "subtitle": "PriceLayer aide les entreprises SaaS B2B à débloquer les revenus captifs dans leur tarification. Nous concevons des niveaux, des offres et des stratégies de monétisation qui augmentent les revenus et réduisent le taux de désabonnement.",
+      "badge": "Cabinet de conseil en pricing SaaS B2B",
+      "title": "Votre tarification vous fait perdre de l’argent.",
+      "subtitle": "PriceLayer aide les entreprises SaaS B2B à récupérer le revenu bloqué dans leur tarification. Nous concevons des paliers, du packaging et des stratégies de monétisation qui font croître le chiffre d’affaires et réduisent le churn.",
       "cta": "Réserver un appel stratégique",
       "ctaSecondary": "Découvrir notre approche"
     },
     "stats": {
       "companiesValue": "200+",
-      "companiesLabel": "Entreprises SaaS conseillées",
-      "revenueValue": "23%",
-      "revenueLabel": "Augmentation moyenne des revenus",
-      "arrValue": "2,1 Md $",
+      "companiesLabel": "entreprises SaaS conseillées",
+      "revenueValue": "23 %",
+      "revenueLabel": "hausse moyenne du revenu",
+      "arrValue": "2,1 Md$",
       "arrLabel": "ARR optimisé",
       "migrationsValue": "50+",
-      "migrationsLabel": "Migrations tarifaires menées"
+      "migrationsLabel": "migrations tarifaires menées"
     },
     "services": {
-      "heading": "Stratégie tarifaire, pas logiciel de tarification",
-      "subheading": "Nous travaillons aux côtés de votre équipe pour concevoir une tarification qui stimule la croissance. Pas de verrouillage de plateforme, pas de frais logiciels continus.",
+      "heading": "Une stratégie de pricing, pas un logiciel de pricing",
+      "subheading": "Nous travaillons aux côtés de votre équipe pour concevoir une tarification qui stimule la croissance. Pas de dépendance à une plateforme, pas de frais logiciels récurrents.",
       "architecture": {
         "title": "Architecture tarifaire",
-        "description": "Concevez des niveaux optimaux, des restrictions de fonctionnalités et des points de prix soutenus par des recherches sur la volonté de payer et une analyse concurrentielle."
+        "description": "Définissez des paliers optimaux, un verrouillage des fonctionnalités et des niveaux de prix fondés sur des études de propension à payer et une analyse concurrentielle."
       },
       "packaging": {
-        "title": "Stratégie d'emballage",
-        "description": "Regroupez les fonctionnalités en offres qui stimulent les revenus d'expansion, réduisent les frictions décisionnelles et s'alignent sur la façon dont les clients achètent réellement."
+        "title": "Stratégie de packaging",
+        "description": "Concevez un packaging qui regroupe les fonctionnalités en offres, stimule les revenus d’expansion, réduit les obstacles à la décision et s’aligne sur la façon dont vos clients achètent réellement."
       },
       "audit": {
         "title": "Audit de monétisation",
-        "description": "Identifiez les fuites de revenus dans votre modèle actuel. Nous analysons votre tarification, vos données d'utilisation et vos modèles de désabonnement pour trouver des gains rapides."
+        "description": "Identifiez les fuites de revenus dans votre modèle actuel. Nous analysons votre tarification, vos données d’usage et vos schémas de churn pour repérer les gains rapides."
       }
     },
     "howItWorks": {
       "heading": "Comment ça marche",
-      "subheading": "Un processus éprouvé en trois phases qui minimise les risques et maximise l'impact."
+      "subheading": "Un processus éprouvé en trois phases, qui minimise les risques et maximise l’impact."
     },
     "steps": {
       "diagnostic": {
         "title": "Diagnostic",
-        "description": "Nous auditez votre tarification actuelle, interviewons les clients et comparons votre paysage concurrentiel."
+        "description": "Nous auditons votre tarification actuelle, interrogeons vos clients et la comparons au paysage concurrentiel."
       },
       "design": {
         "title": "Conception",
-        "description": "Nous modélisons et testons de nouvelles structures tarifaires, exécutons des simulations et concevons des offres qui correspondent à vos métriques de valeur."
+        "description": "Nous modélisons et testons de nouvelles structures tarifaires, lançons des simulations et concevons un packaging aligné sur vos métriques de valeur."
       },
       "deploy": {
-        "title": "Déploiement",
-        "description": "Nous vous aidons à déployer les changements tarifaires avec des plans de migration, une communication de changement et des stratégies d'atténuation du désabonnement."
+        "title": "Deploy",
+        "description": "Nous vous aidons à déployer les changements de tarification avec des plans de migration, une communication dédiée et des stratégies pour limiter le churn."
       }
     },
     "positioning": {
-      "heading": "Vous n'avez pas besoin d'un autre outil de facturation. Vous avez besoin d'une stratégie de tarification.",
-      "description": "Paddle, Stripe et Chargebee gèrent l’infrastructure de facturation. Mais une bonne infrastructure avec un mauvais pricing vous fait perdre de l’argent. PriceLayer est la couche stratégique qui se place au-dessus de votre stack de facturation, pour que chaque palier, chaque restriction de fonctionnalités et chaque niveau de prix soit optimisé pour la croissance."
+      "heading": "Vous n’avez pas besoin d’un outil de facturation de plus. Vous avez besoin d’une stratégie de pricing.",
+      "description": "Paddle, Stripe et Chargebee gèrent l’infrastructure de facturation. Mais une bonne infrastructure associée à un mauvais pricing laisse tout de même du revenu sur la table. PriceLayer est la couche stratégique qui se place au-dessus de votre stack de facturation, pour que chaque palier, chaque verrouillage de fonctionnalité et chaque niveau de prix soit optimisé pour la croissance."
     },
     "testimonials": {
-      "heading": "Approuvé par les leaders SaaS",
+      "heading": "La confiance des leaders SaaS",
       "chen": {
-        "quote": "PriceLayer nous a aidés à restructurer notre tarification d'un tarif forfaitaire à des niveaux basés sur l'utilisation. Nos revenus d'expansion ont augmenté de 34% au premier trimestre.",
+        "quote": "PriceLayer nous a aidés à passer d’un tarif forfaitaire à des paliers basés sur l’usage. Nos revenus d’expansion ont augmenté de 34 % au premier trimestre.",
         "name": "Sarah Chen",
-        "title": "VP des revenus, DataSync"
+        "title": "VP Revenue, DataSync"
       },
       "rivera": {
-        "quote": "Nous sous-évaluions notre niveau entreprise de 40%. L'audit de PriceLayer s'est amorti en un mois.",
+        "quote": "Nous sous-tarifions notre offre entreprise de 40 %. L’audit de PriceLayer s’est remboursé dès le premier mois.",
         "name": "Marcus Rivera",
-        "title": "PDG, CloudQueue"
+        "title": "CEO, CloudQueue"
       },
       "okafor": {
-        "quote": "La refonte de l'emballage a réduit notre cycle de vente de deux semaines. Les prospects pouvaient auto-sélectionner le bon niveau sans démonstration.",
+        "quote": "La refonte de notre packaging a réduit notre cycle de vente de deux semaines. Les prospects choisissent eux-mêmes la bonne offre, sans démo.",
         "name": "Amira Okafor",
-        "title": "Responsable de la croissance, FormStack Pro"
+        "title": "Responsable croissance, FormStack Pro"
       }
     },
     "cta": {
-      "headline": "Prêt à arrêter de deviner sur la tarification?",
+      "headline": "Prêt à arrêter de deviner votre pricing ?",
       "buttonText": "Réserver un appel stratégique gratuit"
     }
   },
   "AboutPage": {
     "mission": {
       "heading": "À propos de PriceLayer",
-      "description": "Nous croyons que la tarification est le levier de croissance le plus sous-exploité dans SaaS. La plupart des entreprises consacrent des mois au produit et des minutes à la tarification. Nous existons pour changer cela."
+      "description": "Nous pensons que le pricing est le levier de croissance le plus sous-exploité du SaaS. La plupart des entreprises passent des mois sur le produit et quelques minutes sur la tarification. Nous sommes là pour changer cela."
     },
     "approach": {
       "heading": "Notre approche",
-      "paragraph1": "PriceLayer combine la recherche quantitative rigoureuse avec une expertise approfondie du domaine SaaS. Chaque engagement commence par comprendre vos clients, votre paysage concurrentiel et vos objectifs de croissance.",
-      "paragraph2": "Nous utilisons une combinaison d'<strong>analyse comparative concurrentielle</strong>, de <strong>recherche sur la volonté de payer</strong> et d'<strong>analyse des métriques de valeur</strong> pour concevoir une tarification qui aligne ce que vous facturez avec la valeur que vos clients reçoivent réellement.",
-      "paragraph3": "Le résultat: des taux de conversion plus élevés, de meilleurs revenus d'expansion, un taux de désabonnement plus faible et un modèle tarifaire qui évolue avec votre entreprise."
+      "paragraph1": "PriceLayer allie une recherche quantitative rigoureuse et une expertise approfondie du SaaS. Chaque accompagnement commence par la compréhension de vos clients, de votre paysage concurrentiel et de vos objectifs de croissance.",
+      "paragraph2": "Nous combinons <strong>l’analyse comparative concurrentielle</strong>, <strong>les études de propension à payer</strong> et <strong>l’analyse des métriques de valeur</strong> pour concevoir une tarification qui aligne ce que vous facturez sur la valeur que vos clients reçoivent réellement.",
+      "paragraph3": "Le résultat : des taux de conversion plus élevés, de meilleurs revenus d’expansion, un churn réduit et un modèle tarifaire qui évolue avec votre activité."
     },
     "team": {
-      "heading": "Rencontrez l'équipe",
+      "heading": "Rencontrez l’équipe",
       "voss": {
         "name": "Elena Voss",
-        "title": "Fondatrice et stratège principale",
-        "bio": "Ancienne VP de la tarification dans une entreprise SaaS avec 500 M $ de revenus annuels récurrents. 12 ans d'expérience en stratégie tarifaire B2B et monétisation."
+        "title": "Fondatrice et stratège en chef",
+        "bio": "Ancienne VP Pricing dans une entreprise SaaS à 500 M$ d’ARR. 12 ans d’expérience en stratégie tarifaire et monétisation B2B."
       },
       "okonkwo": {
         "name": "James Okonkwo",
-        "title": "Analyste principal en tarification",
-        "bio": "Data scientist devenu spécialiste de la tarification. A construit des modèles tarifaires pour plus de 80 entreprises SaaS dans les secteurs de la fintech, des DevTools et du MarTech."
+        "title": "Analyste pricing senior",
+        "bio": "Data scientist devenu spécialiste de la tarification. A construit des modèles de pricing pour plus de 80 entreprises SaaS dans la fintech, les DevTools et le MarTech."
       },
       "sharma": {
         "name": "Priya Sharma",
-        "title": "Responsable de l'emballage et du GTM",
-        "bio": "10 ans en marketing produit et stratégie de mise sur le marché. Expert en conception de niveaux, restriction de fonctionnalités et communication de lancement."
+        "title": "Responsable packaging et GTM",
+        "bio": "10 ans en marketing produit et stratégie go-to-market. Experte en conception de paliers, verrouillage de fonctionnalités et communication de lancement."
       },
       "kim": {
         "name": "Daniel Kim",
         "title": "Directeur de la recherche",
-        "bio": "Doctorat en économie comportementale. Dirige la recherche sur la volonté de payer et l'analyse conjointe pour chaque engagement client."
+        "bio": "Docteur en économie comportementale. Il dirige les études de propension à payer et l’analyse conjointe pour chaque accompagnement client."
       }
     },
     "values": {
       "heading": "Nos valeurs",
       "evidence": {
-        "title": "Les preuves plutôt que l'intuition",
-        "description": "Chaque recommandation est soutenue par des données — recherche sur la volonté de payer, analyse comparative concurrentielle et analyse d'utilisation. Nous ne devinons pas."
+        "title": "Les preuves avant l’intuition",
+        "description": "Chaque recommandation repose sur des données : études de propension à payer, analyse comparative concurrentielle et analytique d’usage. Nous ne devinons pas."
       },
       "revenue": {
-        "title": "Revenus sans ressentiment",
-        "description": "Une bonne tarification augmente les revenus et fait sentir aux clients qu'ils obtiennent une bonne affaire. Nous optimisons pour la confiance à long terme, pas l'extraction à court terme."
+        "title": "Du revenu sans ressentiment",
+        "description": "Une bonne tarification fait croître le revenu et donne aux clients le sentiment de faire une bonne affaire. Nous optimisons pour la confiance à long terme, pas pour l’extraction à court terme."
       },
       "partnership": {
-        "title": "Partenariat à long terme",
-        "description": "La tarification n'est pas un projet ponctuel. Nous construisons des relations durables et revenons pour des examens tarifaires à mesure que votre produit et votre marché évoluent."
+        "title": "Un partenariat sur la durée",
+        "description": "La tarification n’est pas un projet ponctuel. Nous construisons des relations durables et revenons pour des revues tarifaires à mesure que votre produit et votre marché évoluent."
       }
     },
     "cta": {
-      "headline": "Vous voulez travailler avec nous?",
+      "headline": "Vous voulez travailler avec nous ?",
       "buttonText": "Nous contacter"
     }
   },
   "ContactPage": {
-    "title": "Parlons tarification.",
-    "subtitle": "Parlez-nous de votre entreprise et nous vous répondrons dans un jour ouvrable.",
+    "title": "Parlons pricing.",
+    "subtitle": "Parlez-nous de votre entreprise, nous vous répondrons sous un jour ouvré.",
     "success": {
-      "title": "Message reçu!",
-      "message": "Nous vous répondrons dans un jour ouvrable."
+      "title": "Message reçu !",
+      "message": "Nous vous répondrons sous un jour ouvré."
     },
     "form": {
       "nameLabel": "Nom",
@@ -177,86 +177,86 @@
       "emailLabel": "E-mail",
       "emailPlaceholder": "vous@entreprise.com",
       "companyLabel": "Entreprise",
-      "companyPlaceholder": "Nom de l'entreprise",
-      "sizeLabel": "Taille de l'entreprise",
-      "sizePlaceholder": "Sélectionner la taille",
+      "companyPlaceholder": "Nom de l’entreprise",
+      "sizeLabel": "Taille de l’entreprise",
+      "sizePlaceholder": "Sélectionner une taille",
       "messageLabel": "Message",
-      "messagePlaceholder": "Parlez-nous de votre défi tarifaire...",
+      "messagePlaceholder": "Parlez-nous de votre défi tarifaire…",
       "submitButton": "Envoyer le message"
     },
     "companySizes": {
-      "1to10": "1-10 employés",
-      "11to50": "11-50 employés",
-      "51to200": "51-200 employés",
-      "201to1000": "201-1000 employés",
-      "1000plus": "1000+ employés"
+      "1to10": "1 à 10 salariés",
+      "11to50": "11 à 50 salariés",
+      "51to200": "51 à 200 salariés",
+      "201to1000": "201 à 1 000 salariés",
+      "1000plus": "Plus de 1 000 salariés"
     },
     "sidebar": {
-      "emailTitle": "Nous envoyer un e-mail",
-      "responseTimeTitle": "Temps de réponse",
-      "responseTimeText": "Nous répondons dans un jour ouvrable, généralement plus vite.",
-      "expectTitle": "À quoi s'attendre",
-      "expectText": "Un appel d'introduction de 30 minutes pour comprendre votre modèle tarifaire actuel, vos défis et vos objectifs de croissance. Pas de pitch, juste une conversation."
+      "emailTitle": "Écrivez-nous",
+      "responseTimeTitle": "Délai de réponse",
+      "responseTimeText": "Nous répondons sous un jour ouvré, souvent plus vite.",
+      "expectTitle": "À quoi vous attendre",
+      "expectText": "Un Diagnostic gratuit de 30 minutes pour comprendre votre modèle de pricing actuel, vos défis et vos objectifs de croissance. Pas de pitch, juste une conversation."
     }
   },
   "SignupPage": {
     "title": "Commencez avec un diagnostic tarifaire gratuit.",
-    "subtitle": "Parlez-nous de votre entreprise et nous planifierons votre Diagnostic gratuit, une session offerte de 30 minutes.",
+    "subtitle": "Parlez-nous de votre entreprise et nous planifierons votre appel de diagnostic gratuit, une session offerte de 30 minutes.",
     "success": {
-      "title": "Vous êtes inscrit!",
-      "message": "Nous vous recontacterons sous un jour ouvré pour planifier votre Diagnostic gratuit."
+      "title": "C’est fait !",
+      "message": "Nous vous contacterons sous un jour ouvré pour planifier votre appel de diagnostic gratuit."
     },
     "form": {
       "nameLabel": "Nom complet",
       "namePlaceholder": "Votre nom complet",
       "emailLabel": "E-mail professionnel",
       "emailPlaceholder": "vous@entreprise.com",
-      "companyLabel": "Nom de l'entreprise",
-      "companyPlaceholder": "Nom de l'entreprise",
-      "arrLabel": "Plage de revenus annuels récurrents actuelle",
-      "arrPlaceholder": "Sélectionner la plage",
-      "challengeLabel": "Plus grand défi tarifaire",
-      "challengePlaceholder": "Par exemple, nous ne sommes pas sûrs que nos niveaux soient corrects, nous pensons que nous sous-évaluons l'entreprise...",
-      "submitButton": "Demander un diagnostic gratuit"
+      "companyLabel": "Nom de l’entreprise",
+      "companyPlaceholder": "Nom de l’entreprise",
+      "arrLabel": "Tranche d’ARR actuel",
+      "arrPlaceholder": "Sélectionner une tranche",
+      "challengeLabel": "Principal défi tarifaire",
+      "challengePlaceholder": "ex. : Nous ne sommes pas sûrs que nos paliers soient bons, nous pensons sous-tarifer l’offre entreprise…",
+      "submitButton": "Demander un Diagnostic gratuit"
     },
     "arrRanges": {
       "preRevenue": "Pré-revenus",
-      "0to1m": "$0 - $1M ARR",
-      "1mTo5m": "$1M - $5M ARR",
-      "5mTo20m": "$5M - $20M ARR",
-      "20mTo100m": "$20M - $100M ARR",
-      "100mPlus": "$100M+ ARR"
+      "0to1m": "0 – 1 M$ d’ARR",
+      "1mTo5m": "1 – 5 M$ d’ARR",
+      "5mTo20m": "5 – 20 M$ d’ARR",
+      "20mTo100m": "20 – 100 M$ d’ARR",
+      "100mPlus": "Plus de 100 M$ d’ARR"
     },
     "nextSteps": {
-      "heading": "Que se passe-t-il ensuite?",
+      "heading": "Et ensuite ?",
       "diagnostic": {
         "title": "Appel de diagnostic gratuit",
-        "description": "Nous examinons votre modèle tarifaire actuel, identifions les gains rapides et évaluons l'opportunité."
+        "description": "Nous examinons votre modèle tarifaire actuel, identifions les gains rapides et évaluons le potentiel."
       },
       "proposal": {
-        "title": "Proposition personnalisée",
-        "description": "Sur la base du diagnostic, nous construisons un plan d'engagement sur mesure avec des livrables et un calendrier clairs."
+        "title": "Proposition sur mesure",
+        "description": "Sur la base du diagnostic, nous construisons un plan d’accompagnement adapté, avec des livrables et un calendrier clairs."
       },
       "transformation": {
         "title": "Transformation tarifaire",
-        "description": "Nous exécutons la stratégie ensemble — de la recherche à la conception en passant par le support de déploiement."
+        "description": "Nous exécutons la stratégie ensemble, de la recherche à la conception, jusqu’à l’accompagnement du déploiement."
       }
     }
   },
   "BlogPage": {
-    "title": "Perspectives tarifaires",
-    "subtitle": "Réflexions pratiques sur la stratégie tarifaire, d'emballage et de monétisation SaaS.",
+    "title": "Analyses tarifaires",
+    "subtitle": "Réflexions pratiques sur le pricing, le packaging et la stratégie de monétisation SaaS.",
     "readMore": "Lire la suite",
     "metadata": {
       "title": "Blog — PriceLayer",
-      "description": "Perspectives sur la stratégie tarifaire B2B SaaS, l'emballage et la monétisation de l'équipe PriceLayer."
+      "description": "Analyses sur la stratégie de pricing, le packaging et la monétisation SaaS B2B, par l’équipe PriceLayer."
     }
   },
   "BlogPost": {
     "backToBlog": "Retour au blog",
     "cta": {
-      "headline": "Vous voulez des conseils tarifaires adaptés à votre entreprise?",
-      "buttonText": "Réserver un diagnostic gratuit"
+      "headline": "Vous voulez des conseils tarifaires adaptés à votre entreprise ?",
+      "buttonText": "Réserver un Diagnostic gratuit"
     }
   }
 }
