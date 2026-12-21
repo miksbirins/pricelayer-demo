@@ -58,7 +58,7 @@
       },
       "packaging": {
         "title": "Packaging Strategy",
-        "description": "Bundle features into packages that drive expansion revenue, reduce decision friction, and align with how customers actually buy."
+        "description": "Design packaging that bundles features into plans, drives expansion revenue, reduces decision friction, and aligns with how customers actually buy."
       },
       "audit": {
         "title": "Monetization Audit",
@@ -196,7 +196,7 @@
       "responseTimeTitle": "Response time",
       "responseTimeText": "We respond within one business day, usually faster.",
       "expectTitle": "What to expect",
-      "expectText": "A 30-minute intro call to understand your current pricing model, challenges, and growth goals. No pitch, just a conversation."
+      "expectText": "A 30-minute Free Diagnostic Call to understand your current pricing model, challenges, and growth goals. No pitch, just a conversation."
     }
   },
   "SignupPage": {
@@ -217,7 +217,7 @@
       "arrPlaceholder": "Select range",
       "challengeLabel": "Biggest pricing challenge",
       "challengePlaceholder": "e.g. We're not sure if our tiers are right, we think we're underpricing enterprise...",
-      "submitButton": "Request Free Diagnostic"
+      "submitButton": "Request a Free Diagnostic Call"
     },
     "arrRanges": {
       "preRevenue": "Pre-revenue",
@@ -256,7 +256,7 @@
     "backToBlog": "Back to Blog",
     "cta": {
       "headline": "Want pricing advice tailored to your business?",
-      "buttonText": "Book a Free Diagnostic"
+      "buttonText": "Book a Free Diagnostic Call"
     }
   }
 }
