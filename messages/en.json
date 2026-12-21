@@ -40,7 +40,7 @@
       "ctaSecondary": "See Our Approach"
     },
     "stats": {
-      "companiesValue": "350+",
+      "companiesValue": "200+",
       "companiesLabel": "SaaS Companies Advised",
       "revenueValue": "23%",
       "revenueLabel": "Avg Revenue Uplift",
@@ -111,11 +111,11 @@
     },
     "pricing": {
       "heading": "Simple, transparent engagements",
-      "subheading": "PriceLayer.io engagements are billed in euros, with no retainers and no software fees.",
+      "subheading": "PriceLayer engagements are billed in euros, with no retainers and no software fees.",
       "audit": {
-        "title": "Monetization Review",
-        "price": "€9,900 fixed fee",
-        "description": "We'll move the needle in two weeks, or your money back."
+        "title": "Monetization Audit",
+        "price": "€9,500 fixed fee",
+        "description": "Delivered in 3 weeks. If the audit finds less than twice its fee in recoverable annual revenue, you pay nothing."
       },
       "packaging": {
         "title": "Packaging Strategy",
@@ -127,7 +127,7 @@
         "price": "From €24,000",
         "description": "Tiers, feature gating and price points backed by willingness-to-pay research."
       },
-      "cta": "Book your free 90-minute diagnostic call"
+      "cta": "Book your 30-minute Free Diagnostic Call"
     }
   },
   "AboutPage": {
@@ -214,7 +214,7 @@
     "sidebar": {
       "emailTitle": "Email us",
       "responseTimeTitle": "Response time",
-      "responseTimeText": "We respond within 12 hours, usually faster.",
+      "responseTimeText": "We respond within one business day, usually faster.",
       "expectTitle": "What to expect",
       "expectText": "A 30-minute Free Diagnostic Call to understand your current pricing model, challenges, and growth goals. No pitch, just a conversation."
     }

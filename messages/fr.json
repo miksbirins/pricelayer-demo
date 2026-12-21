@@ -108,6 +108,26 @@
     "cta": {
       "headline": "Prêt à arrêter de deviner votre pricing ?",
       "buttonText": "Réserver un appel stratégique gratuit"
+    },
+    "pricing": {
+      "heading": "Des accompagnements simples et transparents",
+      "subheading": "Les missions PriceLayer sont facturées en euros, sans honoraires d’avance ni frais logiciels.",
+      "audit": {
+        "title": "Audit de monétisation",
+        "price": "9 500 € de forfait fixe",
+        "description": "Livré en 3 semaines. Si l’audit identifie moins de deux fois son montant en revenus annuels récupérables, vous ne payez rien."
+      },
+      "packaging": {
+        "title": "Stratégie de packaging",
+        "price": "À partir de 18 000 €",
+        "description": "Regroupez vos fonctionnalités en offres que vos acheteurs comprennent d’un coup d’œil."
+      },
+      "architecture": {
+        "title": "Architecture tarifaire",
+        "price": "À partir de 24 000 €",
+        "description": "Paliers, feature gating et niveaux de prix fondés sur une étude de propension à payer."
+      },
+      "cta": "Réservez votre appel de diagnostic gratuit de 30 minutes"
     }
   },
   "AboutPage": {
