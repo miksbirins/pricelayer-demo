@@ -10,6 +10,7 @@ import {
   Users,
 } from "lucide-react";
 import CTABanner from "@/components/CTABanner";
+import PricingSection from "@/components/PricingSection";
 import { getTranslations } from "next-intl/server";
 
 export default async function Home() {
@@ -233,6 +234,8 @@ export default async function Home() {
       </section>
 
       {/* Final CTA */}
+      <PricingSection />
+
       <CTABanner
         headline={t("cta.headline")}
         buttonText={t("cta.buttonText")}
