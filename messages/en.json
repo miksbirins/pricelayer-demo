@@ -40,7 +40,7 @@
       "ctaSecondary": "See Our Approach"
     },
     "stats": {
-      "companiesValue": "200+",
+      "companiesValue": "350+",
       "companiesLabel": "SaaS Companies Advised",
       "revenueValue": "23%",
       "revenueLabel": "Avg Revenue Uplift",
@@ -108,6 +108,26 @@
     "cta": {
       "headline": "Ready to stop guessing on pricing?",
       "buttonText": "Book a Free Strategy Call"
+    },
+    "pricing": {
+      "heading": "Simple, transparent engagements",
+      "subheading": "PriceLayer.io engagements are billed in euros, with no retainers and no software fees.",
+      "audit": {
+        "title": "Monetization Review",
+        "price": "€9,900 fixed fee",
+        "description": "We'll move the needle in two weeks, or your money back."
+      },
+      "packaging": {
+        "title": "Packaging Strategy",
+        "price": "From €18,000",
+        "description": "Bundle features into plans your buyers understand at a glance."
+      },
+      "architecture": {
+        "title": "Pricing Architecture",
+        "price": "From €24,000",
+        "description": "Tiers, feature gating and price points backed by willingness-to-pay research."
+      },
+      "cta": "Book your free 90-minute diagnostic call"
     }
   },
   "AboutPage": {
@@ -194,7 +214,7 @@
     "sidebar": {
       "emailTitle": "Email us",
       "responseTimeTitle": "Response time",
-      "responseTimeText": "We respond within one business day, usually faster.",
+      "responseTimeText": "We respond within 12 hours, usually faster.",
       "expectTitle": "What to expect",
       "expectText": "A 30-minute intro call to understand your current pricing model, challenges, and growth goals. No pitch, just a conversation."
     }
